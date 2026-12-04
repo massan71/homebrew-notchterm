@@ -1,6 +1,6 @@
 cask "notchterm" do
-  version "0.9.0"
-  sha256 "a357676a29f01c99aa3b1ee176031d7e1d9db8db55798304d6d36ffa47373266"
+  version "0.10.0"
+  sha256 "2b1af462fabccb0dd5ef30341fa4866923a727740a1cdc694928c9a8c9deb5b1"
 
   url "https://github.com/massan71/NotchTerm/releases/download/v#{version}/NotchTerm-#{version}.zip"
   name "NotchTerm"
