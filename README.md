@@ -13,3 +13,12 @@ Aggiornare: `brew upgrade --cask notchterm` · Disinstallare: `brew uninstall --
 (`--zap` rimuove anche configurazione e integrazione shell).
 
 Il cask viene aggiornato automaticamente dalla CI di NotchTerm a ogni nuova release.
+
+## GhosttyNotch
+
+Nello stesso tap c'è [GhosttyNotch](https://github.com/massan71/GhosttyNotch), che fa scendere dal notch il quick terminal di
+Ghostty:
+
+```bash
+brew install --cask massan71/notchterm/ghosttynotch
+```
